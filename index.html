@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>สรุปโครงการช่วยเหลือและพัฒนาการเรียนการสอนวิชาวิทยาศาสตร์</title>
+<style>
+:root {
+  --dark:#002f23;
+  --deep:#004835;
+  --mid:#006b51;
+  --light:#00a87d;
+  --glow:#21e0b0;
+  --gold:#ffe8a3;
+  --paper:#fffdf2;
+  --ink:#10241d;
+  --muted:#527064;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin:0;
+  font-family:"Sarabun","Noto Sans Thai","Tahoma",sans-serif;
+  color:var(--ink);
+  font-size:20px;
+  line-height:1.75;
+  background:
+    radial-gradient(circle at 13% 9%, rgba(255,255,255,.38), transparent 18%),
+    radial-gradient(circle at 86% 16%, rgba(33,224,176,.35), transparent 25%),
+    radial-gradient(circle at 28% 84%, rgba(255,232,163,.22), transparent 24%),
+    linear-gradient(135deg,#001f17 0%,#005541 34%,#00a87d 60%,#003426 100%);
+  background-attachment: fixed;
+}
+.wrap {
+  width:min(980px,94vw);
+  margin:0 auto;
+  padding:28px 0 48px;
+}
+.hero {
+  min-height:94vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.panel {
+  width:100%;
+  background:rgba(255,253,242,.96);
+  border:3px solid rgba(255,232,163,.95);
+  border-radius:34px;
+  padding:42px 36px;
+  box-shadow:0 24px 78px rgba(0,0,0,.36), inset 0 0 70px rgba(0,168,125,.10);
+  text-align:center;
+}
+.badge {
+  display:inline-block;
+  background:linear-gradient(135deg,var(--deep),var(--light));
+  color:white;
+  border:1px solid var(--gold);
+  border-radius:999px;
+  padding:8px 20px;
+  font-weight:900;
+  letter-spacing:.02em;
+  margin-bottom:18px;
+  box-shadow:0 8px 22px rgba(0,0,0,.18);
+}
+h1 {
+  margin:0;
+  font-size:clamp(2rem,4.8vw,3.3rem);
+  line-height:1.35;
+  color:var(--dark);
+  text-shadow:0 1px 0 #fff;
+}
+.project-title {
+  margin:16px auto 22px;
+  font-size:clamp(1.25rem,2.6vw,1.75rem);
+  line-height:1.55;
+  color:var(--deep);
+  font-weight:900;
+  max-width:850px;
+}
+.divider {
+  width:180px;
+  height:5px;
+  border-radius:999px;
+  margin:24px auto;
+  background:linear-gradient(90deg,var(--gold),var(--light),var(--gold));
+}
+.byline {
+  margin:18px auto 4px;
+  color:var(--muted);
+  font-weight:800;
+}
+.name {
+  font-size:clamp(1.35rem,3vw,2rem);
+  color:var(--dark);
+  font-weight:900;
+}
+.role {
+  font-size:1.1rem;
+  color:var(--deep);
+  font-weight:700;
+}
+.summary {
+  text-align:left;
+  margin-top:28px;
+  background:#ecfff8;
+  border-left:8px solid var(--light);
+  border-radius:18px;
+  padding:18px 22px;
+  font-size:1.05rem;
+}
+.links {
+  margin-top:28px;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:16px;
+}
+.link-card {
+  display:grid;
+  grid-template-columns:auto 1fr;
+  gap:6px 14px;
+  align-items:start;
+  text-align:left;
+  text-decoration:none;
+  color:var(--ink);
+  background:linear-gradient(135deg,#ffffff,#effff9);
+  border:2px solid rgba(0,168,125,.42);
+  border-radius:22px;
+  padding:18px 20px;
+  box-shadow:0 10px 24px rgba(0,75,56,.14);
+  transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.link-card:hover {
+  transform:translateY(-3px);
+  border-color:var(--light);
+  box-shadow:0 16px 34px rgba(0,75,56,.24);
+}
+.pin {
+  grid-row:1 / span 4;
+  font-size:1.55rem;
+  line-height:1.2;
+}
+.link-title {
+  font-size:1.18rem;
+  font-weight:900;
+  color:var(--deep);
+}
+.link-desc {
+  color:#34584d;
+  font-size:1rem;
+}
+.note {
+  display:block;
+  color:#7a2e00;
+  background:#fff6dc;
+  border-left:5px solid #d89b00;
+  border-radius:10px;
+  padding:8px 11px;
+  font-size:.98rem;
+  font-weight:800;
+}
+.url {
+  color:#7a4f00;
+  font-weight:800;
+  font-size:.92rem;
+  overflow-wrap:anywhere;
+}
+.footer {
+  text-align:center;
+  color:white;
+  opacity:.92;
+  padding:20px;
+  font-weight:700;
+}
+@media (max-width:720px) {
+  body { font-size:17px; }
+  .panel { padding:30px 20px; border-radius:26px; }
+  .summary { font-size:1rem; }
+  .link-card { padding:16px; }
+}
+@media print {
+  body { background:white; font-size:16px; }
+  .hero { min-height:auto; }
+  .panel { box-shadow:none; border:1px solid #777; }
+  .link-card { box-shadow:none; border:1px solid #999; }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="hero">
+    <div class="panel">
+      <div class="badge">สรุป</div>
+      <h1>โครงการช่วยเหลือและพัฒนาการเรียนการสอนวิชาวิทยาศาสตร์</h1>
+      <div class="project-title">เพื่อช่วยเหลือสามเณรนักเรียนชาวต่างประเทศ โรงเรียนวชิรมกุฏ</div>
+      <div class="divider"></div>
+
+      <div class="byline">จัดทำและนำเสนอโดย</div>
+      <div class="name">พันเอก ศศิพันธุ์ หิรัญวงศ์</div>
+      <div class="role">ครูอาสาประเภทไม่รับค่าตอบแทน<br>โรงเรียนวชิรมกุฏ</div>
+
+      <div class="summary">
+        โครงการนี้มุ่งพัฒนาสื่อและระบบสนับสนุนการเรียนรู้วิชาวิทยาศาสตร์สำหรับสามเณรนักเรียนชาวต่างประเทศ
+        โดยใช้สื่อหลายภาษา การเรียนรู้แบบเพื่อนช่วยเพื่อน และเทคโนโลยีที่เหมาะสม
+        เพื่อช่วยลดอุปสรรคด้านภาษาและเพิ่มโอกาสในการเข้าถึงองค์ความรู้
+      </div>
+
+      <div class="links">
+        
+    <a class="link-card" href="https://bit.ly/krunuiproject00" target="_blank" rel="noopener noreferrer">
+      <span class="pin">📌</span>
+      <span class="link-title">รายละเอียดโครงการฯ</span>
+      <span class="link-desc">รายละเอียดภาพรวมของโครงการช่วยเหลือและพัฒนาการเรียนการสอนวิชาวิทยาศาสตร์</span>
+      
+      <span class="url">https://bit.ly/krunuiproject00</span>
+    </a>
+    
+    <a class="link-card" href="https://bit.ly/krunuiproject22" target="_blank" rel="noopener noreferrer">
+      <span class="pin">📌</span>
+      <span class="link-title">รายละเอียดโครงการนำร่อง / Case Study</span>
+      <span class="link-desc">การศึกษารายกรณีเรื่องการพัฒนาการเรียนการสอนวิชาวิทยาศาสตร์ให้เหมาะสมกับสามเณรนักเรียนชาวบังคลาเทศ ชั้นมัธยมศึกษาปีที่ 2</span>
+      <span class="note">Case Study นี้ เป็นจุดเริ่มต้นของโครงการ และถือเป็นโครงการนำร่องไปด้วยในตัว</span>
+      <span class="url">https://bit.ly/krunuiproject22</span>
+    </a>
+    
+    <a class="link-card" href="https://da.gd/krunuiT44" target="_blank" rel="noopener noreferrer">
+      <span class="pin">📌</span>
+      <span class="link-title">ตัวอย่างเว็บสรุปวิชาวิทยาศาสตร์ ชั้น ม.2 เป็นภาษาเบงกาลี</span>
+      <span class="link-desc">ตัวอย่างสื่อการเรียนรู้ภาษาเบงกาลีสำหรับสามเณรนักเรียนชาวบังคลาเทศ</span>
+      
+      <span class="url">https://da.gd/krunuiT44</span>
+    </a>
+    
+    <a class="link-card" href="https://da.gd/AssistBN01" target="_blank" rel="noopener noreferrer">
+      <span class="pin">📌</span>
+      <span class="link-title">ข้อมูลที่เป็นประโยชน์ และต้นฉบับภาษาไทยและฉบับแปลอังกฤษและเบงกาลี</span>
+      <span class="link-desc">เอกสารและข้อมูลประกอบการจัดทำสื่อการเรียนรู้หลายภาษา</span>
+      
+      <span class="url">https://da.gd/AssistBN01</span>
+    </a>
+    
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  โรงเรียนวชิรมกุฏ
+</footer>
+</body>
+</html>
